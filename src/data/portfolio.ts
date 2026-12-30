@@ -3,6 +3,7 @@ export type Project = {
   description: string
   url?: string
   stack: string[]
+  visualLabel: string
 }
 
 export type Experience = {
@@ -70,24 +71,28 @@ export const projects: Project[] = [
     description:
       'Collaborated on a live web-based rewards engine for Spatial Edge, modeling automated SMS and mobile-data rewards with event-driven rules and low-latency triggers.',
     stack: ['Team of 6', 'Event-driven systems', 'Web deployment'],
+    visualLabel: 'EVENT-DRIVEN SYSTEMS',
   },
   {
     title: 'Neural Network from Scratch',
     description:
       'Built a modular multi-layer perceptron using NumPy, implementing backpropagation, SGD, momentum, and learning-rate decay without a high-level ML framework.',
     stack: ['Python', 'NumPy', 'Machine learning'],
+    visualLabel: 'MACHINE LEARNING',
   },
   {
     title: 'WISTL Language Compiler',
     description:
       'Designed an LL(1) compiler targeting the JVM, with custom lexical analysis, recursive-descent parsing, type checking, and bytecode generation.',
     stack: ['C', 'Compiler design', 'JVM'],
+    visualLabel: 'LANGUAGES & COMPILERS',
   },
   {
     title: 'LaunchLab Hackathons',
     description:
       'Prototyped health-tech and cloud-scalability solutions, taking ideas to functional full-stack MVPs during two consecutive 48-hour hackathons.',
     stack: ['Full-stack', 'Rapid prototyping', '2024–2025'],
+    visualLabel: 'RAPID PROTOTYPING',
   },
 ]
 

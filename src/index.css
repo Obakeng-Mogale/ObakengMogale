@@ -2,8 +2,8 @@
 
 :root {
   font-family: 'DM Sans', sans-serif;
-  color: #242521;
-  background: #f7f6f1;
+  color: #101828;
+  background: #f7f9fd;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -12,11 +12,14 @@
   font-optical-sizing: auto;
   font-weight: 400;
 
-  --ink: #242521;
-  --muted: #73746d;
-  --paper: #f7f6f1;
-  --accent: #c75838;
-  --line: #deddd5;
+  --ink: #101828;
+  --muted: #627087;
+  --paper: #f7f9fd;
+  --accent: #2864e8;
+  --accent-dark: #184bb9;
+  --navy: #091a33;
+  --blue-soft: #edf3ff;
+  --line: #dce4f0;
   --display-font: 'Space Grotesk', sans-serif;
 }
 

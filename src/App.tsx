@@ -1,5 +1,5 @@
 import { education, experience, projects, profile, skillGroups } from './data/portfolio'
-import { ProjectCard } from './components/ProjectCard'
+import { ProjectSlider } from './components/ProjectSlider'
 import { SiteHeader } from './components/SiteHeader'
 import './App.css'
 
@@ -90,11 +90,7 @@ function App() {
             </div>
             <p className="section-note">From low-level languages to machine learning prototypes.</p>
           </div>
-          <div className="project-grid">
-            {projects.map((project) => (
-              <ProjectCard key={project.title} project={project} />
-            ))}
-          </div>
+          <ProjectSlider projects={projects} />
         </section>
 
         <section className="skills-section">
