@@ -17,6 +17,16 @@ function App() {
               <a className="action action-secondary" href={`mailto:${profile.email}`}>Email me</a>
             </div>
           </div>
+          <figure className="hero-portrait">
+            <img
+              alt="Portrait of Obakeng Mogale wearing a white suit"
+              decoding="async"
+              fetchPriority="high"
+              height={800}
+              src={`${import.meta.env.BASE_URL}personalimg.jpeg`}
+              width={800}
+            />
+          </figure>
         </section>
 
         <section className="work-section page-width" id="projects" aria-labelledby="work-title">

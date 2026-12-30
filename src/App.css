@@ -1,5 +1,5 @@
 /* Hallmark · shape: Long Document · genre: modern-minimal · theme: Console (blue variant by request) · redesign: full
- * hero: Banner · nav: edge-aligned · footer: statement · imagery: none · signature: first-principles headline and looping project carousel · console: graphite with blue and pale project surfaces
+ * hero: Banner · nav: edge-aligned · footer: statement · imagery: personal portrait · signature: first-principles headline and looping project carousel · console: graphite with blue and pale project surfaces
  * axes: dark/grotesk-sans/cool-blue · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V4 · weakest: V, the carousel adds movement to the text-led page without simulated project art */
 /* Hallmark · dropped: Neural Network from Scratch, Real-Time Telecom Rewards Engine, LaunchLab Hackathons · the new brief centers tok_bench, WISTL, and SPAT-2 */
@@ -62,6 +62,9 @@
 
 .hero {
   display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  align-items: center;
+  gap: var(--space-3xl);
   min-height: 56svh;
   align-content: center;
   padding-block: var(--space-2xl) var(--space-3xl);
@@ -69,6 +72,20 @@
 
 .hero-copy {
   max-width: 860px;
+}
+
+.hero-portrait {
+  width: min(100%, 440px);
+  justify-self: end;
+  margin: 0;
+}
+
+.hero-portrait img {
+  width: 100%;
+  aspect-ratio: 1;
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  object-fit: cover;
 }
 
 .hero h1 {
@@ -421,6 +438,14 @@
 }
 
 @media (max-width: 60rem) {
+  .hero {
+    gap: var(--space-2xl);
+  }
+
+  .hero-portrait {
+    width: min(100%, 360px);
+  }
+
   .site-nav {
     gap: var(--space-lg);
   }
@@ -444,8 +469,14 @@
   }
 
   .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-xl);
     min-height: 0;
     padding-block: var(--space-3xl) var(--space-2xl);
+  }
+
+  .hero-portrait {
+    justify-self: start;
   }
 
   .hero h1 {

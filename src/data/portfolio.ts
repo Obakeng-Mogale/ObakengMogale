@@ -18,17 +18,20 @@ export const projects: Project[] = [
   {
     slug: 'tok-bench',
     title: 'tok_bench',
-    description: 'MIDI tokenization and DFA audits.',
+    description:
+      'A research workbench for MIDI symbolic tokenization. It pairs tokenizer experiments with DFA audits to inspect how musical sequences are encoded.',
   },
   {
     slug: 'wistl',
     title: 'WISTL JVM compiler',
-    description: 'An LL(1) compiler for WISTL targeting the Java Virtual Machine.',
+    description:
+      'An LL(1) compiler written in C and targeting the JVM. Its full pipeline covers custom lexical analysis, recursive-descent parsing, type checking, and bytecode generation; all integration tests passed.',
   },
   {
     slug: 'spat-2',
     title: 'SPAT-2',
-    description: 'An architecture and engineering summary of SPAT-2.',
+    description:
+      "A five-month, six-person engineering project to model Cell C's automated SMS and mobile-data rewards flow. The architecture includes event-driven rule evaluation, low-latency triggers, and a user-facing web interface.",
   },
 ]
 
