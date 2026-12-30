@@ -1,0 +1,30 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Long Document",
+  "theme": "Console (deal 1/3)",
+  "axes": "dark/grotesk-sans/chromatic-amber",
+  "hero": "Banner",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "none",
+  "photos": [],
+  "entry": "first-principles headline before project index",
+  "fingerprint": "b445c1f9-console-banner-long-document-obakeng",
+  "sections": [
+   "hero",
+   "project index",
+   "engineering focus",
+   "contact"
+  ],
+  "signature": "first-principles headline and project index",
+  "waived": [],
+  "prompt": "Design and build Obakeng Mogale personal developer portfolio, BSc Computer Science graduate entering BSc Honours in 2027, first-principles engineering focus, tok_bench MIDI tokenization and DFA audits, WISTL JVM compiler, SPAT-2 architecture and engineering summary only.",
+  "job": "hire",
+  "draw": "b445c1f9",
+  "posture": "restrained",
+  "date": "2026-12-30"
+ }
+]

@@ -11,8 +11,7 @@ npm run dev
 
 ## Customize
 
-- Update your profile, experience, projects, skills, and education in `src/data/portfolio.ts`.
-- Add projects with their context, your role, tags, and any public links. Don’t add private project links.
+- Update your profile, projects, and focus areas in `src/data/portfolio.ts`.
 - Edit the page sections in `src/App.tsx` and their styles in `src/App.css`.
 
 ## Build and deploy
@@ -31,9 +30,11 @@ Vite is configured for the project URL `https://obakeng-mogale.github.io/Obakeng
 ├── public/             # Static files copied as-is
 └── src/
     ├── components/     # Reusable page components
-    ├── data/           # Profile and portfolio content
-    ├── App.tsx         # Editorial portfolio layout
-    ├── App.css         # Layout and component styles
-    ├── index.css       # Typography, palette, and global styles
+    ├── data/           # Profile, project, and focus-area content
+    ├── App.tsx         # Portfolio page structure
+    ├── App.css         # Page layout and component styles
+    ├── base.css        # Shared Hallmark browser and accessibility rules
+    ├── tokens.css      # Console theme palette and type tokens
+    ├── index.css       # Root mount sizing
     └── main.tsx        # React entry point
 ```

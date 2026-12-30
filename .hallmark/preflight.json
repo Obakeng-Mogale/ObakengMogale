@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "scope": "page",
+  "route": "/",
+  "pages": [
+    {
+      "file": "src/App.tsx",
+      "line": 8,
+      "kind": "personal portfolio page"
+    }
+  ],
+  "preserved": [
+    "Obakeng Mogale identity",
+    "GitHub, LinkedIn, email, and location",
+    "GitHub Pages React/Vite deployment wiring",
+    "Three-link primary navigation"
+  ],
+  "introduced": [
+    "BSc Computer Science (Data Science) graduate status and BSc Honours in 2027",
+    "tok_bench, WISTL JVM compiler, and SPAT-2 project summaries",
+    "First-principles engineering focus across languages, systems, machine learning, and formal methods",
+    "Console theme with a text-led Banner hero and asymmetric project index"
+  ],
+  "not_added": [
+    "Project repository URLs that could not be verified as public",
+    "SPAT-2 live deployment links, uptime claims, metrics, or screenshots"
+  ],
+  "redesign": {
+    "depth": "full",
+    "shape": "Long Document",
+    "theme": "Console",
+    "hero": "Banner; the drawn Poster posture was not suited to the words-only material",
+    "signature": "First-principles headline and project index"
+  }
+}

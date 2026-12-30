@@ -7,8 +7,8 @@ export function SiteHeader() {
         {profile.name}
       </a>
       <nav className="site-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
         <a href="#projects">Work</a>
+        <a href={profile.githubUrl} target="_blank" rel="noreferrer">GitHub</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
