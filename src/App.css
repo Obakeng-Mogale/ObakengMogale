@@ -237,12 +237,6 @@
   overflow-wrap: break-word;
 }
 
-.project-slide-title code {
-  font-family: var(--font-outlier);
-  font-size: 0.82em;
-  font-weight: 400;
-}
-
 .project-slide-copy {
   max-width: 42ch;
 }

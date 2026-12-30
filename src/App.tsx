@@ -10,7 +10,7 @@ function App() {
       <main>
         <section className="hero page-width" id="about" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <h1 id="hero-title">Engineering from first principles.</h1>
+            <h1 id="hero-title">Models built for software</h1>
             <p className="hero-lead" id="education">{profile.bio}</p>
             <div className="hero-actions">
               <a className="action action-primary" href="#projects">See selected work</a>
@@ -31,7 +31,7 @@ function App() {
 
         <section className="work-section page-width" id="projects" aria-labelledby="work-title">
           <div className="section-heading">
-            <h2 id="work-title">Tokenization, compilers, and architecture.</h2>
+            <h2 id="work-title">Projects</h2>
           </div>
           <ProjectCarousel projects={projects} />
         </section>
@@ -39,10 +39,9 @@ function App() {
         <section className="approach-band" id="approach" aria-labelledby="approach-title">
           <div className="page-width approach-layout">
             <div className="approach-copy">
-              <h2 id="approach-title">Code, systems, and proof.</h2>
+              <h2 id="approach-title">Code, systems, and Machine Learning.</h2>
               <p>
-                I work from the mechanism outward, across low-level software, machine learning,
-                and formal methods.
+                I work from the mechanism outward, across low-level software and machine learning.
               </p>
             </div>
             <dl className="focus-list" id="skills">

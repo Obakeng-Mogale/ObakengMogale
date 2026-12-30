@@ -97,9 +97,7 @@ export function ProjectCarousel({ projects }: ProjectCarouselProps) {
             role="group"
           >
             <div className="project-slide-title">
-              <h3>
-                {project.slug === 'tok-bench' ? <code>{project.title}</code> : project.title}
-              </h3>
+              <h3>{project.title}</h3>
             </div>
             <div className="project-slide-copy">
               <p>{project.description}</p>
