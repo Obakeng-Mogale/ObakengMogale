@@ -10,7 +10,6 @@ export type Experience = {
   organization: string
   role: string
   dates: string
-  location: string
   highlights: string[]
 }
 
@@ -24,10 +23,8 @@ export type Education = {
 
 export const profile = {
   name: 'Obakeng Mogale',
-  role: 'Computer Science · Data Science',
-  location: 'Stellenbosch, South Africa',
   intro:
-    'Final-year Computer Science student at Stellenbosch University focused on Data Science and systems-level programming. I enjoy building high-performance software from first principles.',
+    'Final-year Computer Science student at Stellenbosch University. I build software across systems programming and machine learning.',
   githubUrl: 'https://github.com/Obakeng-Mogale',
   linkedinUrl: 'https://linkedin.com/in/obakeng-mogale',
   email: 'mogaleobakeng68@gmail.com',
@@ -36,31 +33,26 @@ export const profile = {
 export const experience: Experience[] = [
   {
     organization: 'Stellenbosch University',
-    role: 'Undergraduate Research Assistant · Generative Music Modeling',
+    role: 'Research Assistant · Generative Music',
     dates: '2026 – Present',
-    location: 'Stellenbosch, South Africa',
     highlights: [
-      'Investigating neural sequence architectures and symbolic tokenization strategies for algorithmic music generation.',
-      'Designing preprocessing pipelines and evaluating how well deep learning models retain harmonic and rhythmic structure.',
+      'Researching sequence models and tokenization for generative music.',
     ],
   },
   {
     organization: 'Stellenbosch University',
-    role: 'Teaching Assistant · Computer Science 244 & Mathematics 244',
+    role: 'Teaching Assistant · Computer Science & Mathematics',
     dates: '2026',
-    location: 'Stellenbosch, South Africa',
     highlights: [
-      'Led practical sessions and mentored students in computer architecture, memory management, assembly, and systems programming.',
-      'Facilitated Mathematics 244 tutorials covering formal proofs, real analysis, and linear algebra.',
+      'Taught systems programming, computer architecture, formal proofs, and linear algebra.',
     ],
   },
   {
     organization: 'Private Academic Tutor',
     role: 'Grade 12 Mathematics Tutor',
     dates: '2024',
-    location: 'Stellenbosch, South Africa',
     highlights: [
-      'Created tailored lesson plans focused on formal logic and analytical problem-solving for matric exam preparation.',
+      'Tutored mathematics with an emphasis on logic and problem-solving.',
     ],
   },
 ]
@@ -69,28 +61,28 @@ export const projects: Project[] = [
   {
     title: 'Real-Time Telecom Rewards Engine',
     description:
-      'Collaborated on a live web-based rewards engine for Spatial Edge, modeling automated SMS and mobile-data rewards with event-driven rules and low-latency triggers.',
-    stack: ['Team of 6', 'Event-driven systems', 'Web deployment'],
+      'Built a live rewards engine using event-driven rules and low-latency triggers.',
+    stack: ['Event-driven systems', 'Web deployment'],
     visualLabel: 'EVENT-DRIVEN SYSTEMS',
   },
   {
     title: 'Neural Network from Scratch',
     description:
-      'Built a modular multi-layer perceptron using NumPy, implementing backpropagation, SGD, momentum, and learning-rate decay without a high-level ML framework.',
+      'Implemented a multi-layer perceptron, backpropagation, SGD, and momentum in NumPy.',
     stack: ['Python', 'NumPy', 'Machine learning'],
     visualLabel: 'MACHINE LEARNING',
   },
   {
     title: 'WISTL Language Compiler',
     description:
-      'Designed an LL(1) compiler targeting the JVM, with custom lexical analysis, recursive-descent parsing, type checking, and bytecode generation.',
+      'Created an LL(1) compiler for the JVM with parsing, type checking, and bytecode generation.',
     stack: ['C', 'Compiler design', 'JVM'],
     visualLabel: 'LANGUAGES & COMPILERS',
   },
   {
     title: 'LaunchLab Hackathons',
     description:
-      'Prototyped health-tech and cloud-scalability solutions, taking ideas to functional full-stack MVPs during two consecutive 48-hour hackathons.',
+      'Prototyped health-tech and cloud tools into full-stack hackathon MVPs.',
     stack: ['Full-stack', 'Rapid prototyping', '2024–2025'],
     visualLabel: 'RAPID PROTOTYPING',
   },
@@ -121,14 +113,13 @@ export const education: Education[] = [
     qualification: 'BSc Computer Science · Focal area: Data Science',
     dates: 'Jan 2024 – Dec 2026 (Expected)',
     location: 'Stellenbosch, South Africa',
-    details:
-      'Relevant coursework: Data Structures, Algorithms, Systems Programming, Computer Architecture, Real Analysis, Linear Algebra, Statistical Inference, and Machine Learning.',
+    details: 'Focus: data science, algorithms, systems, and machine learning.',
   },
   {
     institution: 'The Way Christian School',
     qualification: 'National Senior Certificate (NSC)',
     dates: 'Jan 2019 – Dec 2023',
     location: 'Pretoria, South Africa',
-    details: 'Cum Laude Leadership Program, 2023.',
+    details: 'Cum Laude Leadership Program.',
   },
 ]

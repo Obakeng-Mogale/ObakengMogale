@@ -1,26 +1,24 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-  font-family: 'DM Sans', sans-serif;
-  color: #101828;
-  background: #f7f9fd;
+  font-family: 'Manrope', sans-serif;
+  color: #0a162b;
+  background: #fff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-
-  font-optical-sizing: auto;
   font-weight: 400;
 
-  --ink: #101828;
-  --muted: #627087;
-  --paper: #f7f9fd;
-  --accent: #2864e8;
-  --accent-dark: #184bb9;
-  --navy: #091a33;
-  --blue-soft: #edf3ff;
-  --line: #dce4f0;
-  --display-font: 'Space Grotesk', sans-serif;
+  --ink: #0a162b;
+  --muted: #52627a;
+  --paper: #fff;
+  --accent: #155eef;
+  --accent-dark: #1048bf;
+  --navy: #07162d;
+  --blue-soft: #e8f0ff;
+  --line: #d7e2f1;
+  --display-font: 'Manrope', sans-serif;
 }
 
 * {
@@ -35,12 +33,13 @@ html {
 body {
   min-width: 320px;
   margin: 0;
+  font-style: normal;
 }
 
 body,
 button,
 a {
-  font-family: 'DM Sans', sans-serif;
+  font-family: 'Manrope', sans-serif;
 }
 
 a {

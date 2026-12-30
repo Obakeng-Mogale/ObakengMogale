@@ -14,6 +14,7 @@ npm run dev
 - Update your name, role, introduction, and GitHub profile in `src/data/portfolio.ts`.
 - Add projects to the `projects` array in that file. Each project can include a title, description, tech stack, and optional URL.
 - Edit the page sections in `src/App.tsx` and their styles in `src/App.css`.
+- Replace the hero portrait placeholder in `src/App.tsx` with your image when ready; import it from `src/assets/` so Vite handles the GitHub Pages path.
 
 ## Build and deploy
 

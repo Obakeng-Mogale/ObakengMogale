@@ -8,48 +8,36 @@ function App() {
     <>
       <SiteHeader />
       <main>
-        <section className="hero page-width" id="home">
+        <section className="hero" id="home">
           <div className="hero-copy">
-            <p className="eyebrow">{profile.location} · {profile.role}</p>
             <h1>
-              Hello, I’m <span>Obakeng.</span>
+              <span>{profile.name}.</span>
               <br />
-              I build software from first principles.
+              I build systems
+              <br />
+              and ML software.
             </h1>
             <p className="hero-description">{profile.intro}</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#projects">
-                Explore my work <span aria-hidden="true">↓</span>
-              </a>
-              <a className="text-link" href={profile.linkedinUrl} target="_blank" rel="noreferrer">
-                Connect on LinkedIn <span aria-hidden="true">↗</span>
+                Explore my projects <span aria-hidden="true">↓</span>
               </a>
             </div>
           </div>
-          <div className="hero-art" aria-hidden="true">
-            <div className="art-sun" />
-            <div className="art-card">
-              <span className="art-card-label">AREAS OF INTEREST</span>
-              <span className="art-card-title">Systems.<br />Data.<br />Curiosity.</span>
-              <span className="art-card-mark">✳</span>
-            </div>
-            <span className="art-orbit art-orbit-one" />
-            <span className="art-orbit art-orbit-two" />
+          <div className="hero-photo-placeholder" aria-hidden="true">
+            <span>OM</span>
+            <span>PORTRAIT</span>
           </div>
         </section>
 
         <section className="about-section" id="about">
           <div className="page-width about-layout">
-            <p className="section-index">01 / ABOUT</p>
+            <p className="section-index">ABOUT</p>
             <div>
-              <h2>Curious about how things work</h2>
+              <h2>Systems, data, and useful software.</h2>
               <p>
-                I’m a final-year Computer Science student at Stellenbosch University,
-                specializing in Data Science and systems-level programming. I’m
-                interested in the ideas beneath the interfaces: architecture,
-                compilers, concurrency, and the models that help computers learn.
-                Outside my own projects, I enjoy teaching and helping others build
-                confidence with technical subjects.
+                I study Computer Science at Stellenbosch University and build software
+                across systems programming, machine learning, and generative music.
               </p>
             </div>
           </div>
@@ -58,17 +46,15 @@ function App() {
         <section className="experience-section page-width" id="experience">
           <div className="section-heading">
             <div>
-              <p className="section-index">02 / EXPERIENCE</p>
+              <p className="section-index">EXPERIENCE</p>
               <h2>Where I’ve contributed</h2>
             </div>
-            <p className="section-note">Teaching, research, and helping people learn.</p>
           </div>
           <div className="experience-list">
             {experience.map((item) => (
               <article className="experience-item" key={`${item.organization}-${item.role}`}>
                 <div className="experience-meta">
                   <p className="experience-dates">{item.dates}</p>
-                  <p className="experience-location">{item.location}</p>
                 </div>
                 <div className="experience-details">
                   <p className="experience-organization">{item.organization}</p>
@@ -85,10 +71,9 @@ function App() {
         <section className="projects-section page-width" id="projects">
           <div className="section-heading">
             <div>
-              <p className="section-index">03 / SELECTED WORK</p>
-              <h2>Projects & experiments</h2>
+              <p className="section-index">SELECTED WORK</p>
+              <h2>Projects</h2>
             </div>
-            <p className="section-note">From low-level languages to machine learning prototypes.</p>
           </div>
           <ProjectSlider projects={projects} />
         </section>
@@ -97,8 +82,8 @@ function App() {
           <div className="page-width">
             <div className="section-heading">
               <div>
-                <p className="section-index">04 / TOOLKIT</p>
-                <h2>Skills & interests</h2>
+                <p className="section-index">TOOLKIT</p>
+                <h2>Skills</h2>
               </div>
             </div>
             <div className="skills-grid">
@@ -117,8 +102,8 @@ function App() {
         <section className="education-section page-width" id="education">
           <div className="section-heading">
             <div>
-              <p className="section-index">05 / EDUCATION</p>
-              <h2>Learning foundations</h2>
+              <p className="section-index">EDUCATION</p>
+              <h2>What I’m learning</h2>
             </div>
           </div>
           <div className="education-list">
@@ -137,11 +122,10 @@ function App() {
 
         <section className="contact-section" id="contact">
           <div className="page-width contact-content">
-            <p className="section-index">06 / GET IN TOUCH</p>
-            <h2>Let’s talk about what you’re building.</h2>
-            <p>For opportunities, collaboration, or a good technical conversation, feel free to reach out.</p>
-            <a className="button button-light" href={`mailto:${profile.email}`}>
-              {profile.email} <span aria-hidden="true">↗</span>
+            <p className="section-index">CONTACT</p>
+            <h2>Let’s build something useful.</h2>
+            <a className="contact-email" href={`mailto:${profile.email}`}>
+              Email me: {profile.email} <span aria-hidden="true">↗</span>
             </a>
             <div className="contact-links">
               <a href={profile.linkedinUrl} target="_blank" rel="noreferrer">LinkedIn ↗</a>

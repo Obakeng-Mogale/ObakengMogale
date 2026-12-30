@@ -13,7 +13,6 @@ export function ProjectSlider({ projects }: ProjectSliderProps) {
     return null
   }
 
-  const activeProject = projects[activeIndex]
   const finishSwipe = (endX: number) => {
     if (touchStartX.current === null) {
       return
@@ -56,16 +55,13 @@ export function ProjectSlider({ projects }: ProjectSliderProps) {
               inert={index !== activeIndex}
             >
               <div className="project-visual" data-variant={index % 4}>
-                <span className="project-visual-index">{String(index + 1).padStart(2, '0')}</span>
                 <span className="project-visual-label">{project.visualLabel}</span>
                 <span className="project-visual-orbit" aria-hidden="true" />
                 <span className="project-visual-core" aria-hidden="true" />
                 <span className="project-visual-caption">OBAKENG / PROJECTS</span>
               </div>
               <div className="project-slide-content">
-                <p className="project-slide-kicker">
-                  PROJECT {String(index + 1).padStart(2, '0')}
-                </p>
+                <p className="project-slide-kicker">FEATURED PROJECT</p>
                 <h3>{project.title}</h3>
                 <p className="project-slide-description">{project.description}</p>
                 <ul className="project-stack" aria-label="Technologies and focus">
@@ -94,10 +90,6 @@ export function ProjectSlider({ projects }: ProjectSliderProps) {
             />
           ))}
         </div>
-        <p className="project-slider-count" aria-live="polite">
-          {String(activeIndex + 1).padStart(2, '0')} <span>/</span> {String(projects.length).padStart(2, '0')}
-          <span className="project-slider-current-title"> · {activeProject.title}</span>
-        </p>
         <div className="project-slider-arrows">
           <button
             aria-label="Previous project"
