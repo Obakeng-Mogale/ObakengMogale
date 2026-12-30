@@ -1,4 +1,5 @@
 import { focusAreas, profile, projects } from './data/portfolio'
+import { ProjectCarousel } from './components/ProjectCarousel'
 import { SiteHeader } from './components/SiteHeader'
 import './App.css'
 
@@ -22,14 +23,7 @@ function App() {
           <div className="section-heading">
             <h2 id="work-title">Tokenization, compilers, and architecture.</h2>
           </div>
-          <div className="project-grid">
-            {projects.map((project) => (
-              <article className={`project-card project-card--${project.slug}`} key={project.slug}>
-                <h3>{project.slug === 'tok-bench' ? <code>{project.title}</code> : project.title}</h3>
-                <p>{project.description}</p>
-              </article>
-            ))}
-          </div>
+          <ProjectCarousel projects={projects} />
         </section>
 
         <section className="approach-band" id="approach" aria-labelledby="approach-title">

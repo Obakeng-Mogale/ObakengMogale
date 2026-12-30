@@ -29,7 +29,7 @@ Vite is configured for the project URL `https://obakeng-mogale.github.io/Obakeng
 ├── .github/workflows/  # GitHub Pages deployment
 ├── public/             # Static files copied as-is
 └── src/
-    ├── components/     # Reusable page components
+    ├── components/     # Shared header and project carousel
     ├── data/           # Profile, project, and focus-area content
     ├── App.tsx         # Portfolio page structure
     ├── App.css         # Page layout and component styles
