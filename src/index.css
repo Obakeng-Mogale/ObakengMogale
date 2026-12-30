@@ -1,28 +1,27 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
 
 :root {
   font-family: 'Manrope', sans-serif;
-  color: #0a162b;
-  background: #fff;
+  color: #242824;
+  background: #f3f1eb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-weight: 400;
 
-  --ink: #0a162b;
-  --muted: #52627a;
-  --paper: #fff;
-  --accent: #155eef;
-  --accent-dark: #1048bf;
-  --navy: #07162d;
-  --blue-soft: #e8f0ff;
-  --line: #d7e2f1;
-  --display-font: 'Manrope', sans-serif;
+  --ink: #242824;
+  --muted: #60655f;
+  --paper: #f3f1eb;
+  --accent: #315d78;
+  --line: #d7d4cb;
+  --serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
 }
 
 * {
   box-sizing: border-box;
+  font-style: normal;
 }
 
 html {
@@ -32,8 +31,9 @@ html {
 
 body {
   min-width: 320px;
+  min-height: 100vh;
   margin: 0;
-  font-style: normal;
+  background: var(--paper);
 }
 
 body,
@@ -47,13 +47,13 @@ a {
 }
 
 ::selection {
-  color: white;
+  color: var(--paper);
   background: var(--accent);
 }
 
 :focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 4px;
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {

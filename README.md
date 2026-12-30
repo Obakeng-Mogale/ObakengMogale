@@ -11,10 +11,9 @@ npm run dev
 
 ## Customize
 
-- Update your name, role, introduction, and GitHub profile in `src/data/portfolio.ts`.
-- Add projects to the `projects` array in that file. Each project can include a title, description, tech stack, and optional URL.
+- Update your profile, experience, projects, skills, and education in `src/data/portfolio.ts`.
+- Add projects with their context, your role, tags, and any public links. Don’t add private project links.
 - Edit the page sections in `src/App.tsx` and their styles in `src/App.css`.
-- Replace the hero portrait placeholder in `src/App.tsx` with your image when ready; import it from `src/assets/` so Vite handles the GitHub Pages path.
 
 ## Build and deploy
 
@@ -32,9 +31,9 @@ Vite is configured for the project URL `https://obakeng-mogale.github.io/Obakeng
 ├── public/             # Static files copied as-is
 └── src/
     ├── components/     # Reusable page components
-    ├── data/           # Profile and project content
-    ├── App.tsx         # Page sections and layout
-    ├── App.css         # Page styles
-    ├── index.css       # Global styles and design tokens
+    ├── data/           # Profile and portfolio content
+    ├── App.tsx         # Editorial portfolio layout
+    ├── App.css         # Layout and component styles
+    ├── index.css       # Typography, palette, and global styles
     └── main.tsx        # React entry point
 ```

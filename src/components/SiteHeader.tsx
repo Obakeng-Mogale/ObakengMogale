@@ -2,14 +2,13 @@ import { profile } from '../data/portfolio'
 
 export function SiteHeader() {
   return (
-    <header className="site-header">
-      <a className="brand" href="#home" aria-label={`${profile.name} home`}>
-        <span className="brand-mark" aria-hidden="true">OM</span>
-        <span>{profile.name}</span>
+    <header className="site-header page-width">
+      <a className="brand" href="#about">
+        {profile.name}
       </a>
       <nav className="site-nav" aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#projects">Projects</a>
+        <a href="#projects">Work</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>

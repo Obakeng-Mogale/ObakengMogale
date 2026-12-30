@@ -1,9 +1,14 @@
+export type ProjectLink = {
+  label: string
+  href: string
+}
+
 export type Project = {
   title: string
-  description: string
-  url?: string
-  stack: string[]
-  visualLabel: string
+  context: string
+  role: string
+  tags: string[]
+  links?: ProjectLink[]
 }
 
 export type Experience = {
@@ -17,14 +22,15 @@ export type Education = {
   institution: string
   qualification: string
   dates: string
-  location: string
   details: string
 }
 
 export const profile = {
   name: 'Obakeng Mogale',
-  intro:
-    'Final-year Computer Science student at Stellenbosch University. I build software across systems programming and machine learning.',
+  role: 'Computer Science · Data Science',
+  location: 'Stellenbosch, Western Cape',
+  bio:
+    'Final-year Computer Science student at Stellenbosch University specializing in Data Science and systems-level programming. Experienced in teaching computer architecture and pure mathematics, building real-time backend engines, and researching generative sequence models. Passionate about architecting high-performance software from first principles.',
   githubUrl: 'https://github.com/Obakeng-Mogale',
   linkedinUrl: 'https://linkedin.com/in/obakeng-mogale',
   email: 'mogaleobakeng68@gmail.com',
@@ -33,26 +39,28 @@ export const profile = {
 export const experience: Experience[] = [
   {
     organization: 'Stellenbosch University',
-    role: 'Research Assistant · Generative Music',
-    dates: '2026 – Present',
+    role: 'Undergraduate Research Assistant · Generative Music Modeling',
+    dates: '2026—present',
     highlights: [
-      'Researching sequence models and tokenization for generative music.',
+      'Investigating neural sequence architectures and symbolic tokenization for algorithmic music.',
+      'Building preprocessing pipelines and evaluating harmonic and rhythmic structure retention.',
     ],
   },
   {
     organization: 'Stellenbosch University',
-    role: 'Teaching Assistant · Computer Science & Mathematics',
+    role: 'Teaching Assistant · Computer Science 244 & Mathematics 244',
     dates: '2026',
     highlights: [
-      'Taught systems programming, computer architecture, formal proofs, and linear algebra.',
+      'Led labs in computer architecture, memory management, assembly, and systems programming.',
+      'Tutored formal proofs, real analysis, and linear algebra.',
     ],
   },
   {
     organization: 'Private Academic Tutor',
-    role: 'Grade 12 Mathematics Tutor',
+    role: 'Grade 12 Mathematics',
     dates: '2024',
     highlights: [
-      'Tutored mathematics with an emphasis on logic and problem-solving.',
+      'Prepared students through lessons in formal logic and analytical problem-solving.',
     ],
   },
 ]
@@ -60,31 +68,45 @@ export const experience: Experience[] = [
 export const projects: Project[] = [
   {
     title: 'Real-Time Telecom Rewards Engine',
-    description:
-      'Built a live rewards engine using event-driven rules and low-latency triggers.',
-    stack: ['Event-driven systems', 'Web deployment'],
-    visualLabel: 'EVENT-DRIVEN SYSTEMS',
+    context:
+      'For Spatial Edge, a live web app recreating Cell C’s automated SMS and mobile-data rewards flow.',
+    role:
+      'On a six-person team, worked on event-driven rule evaluation, low-latency triggers, and the user interface.',
+    tags: ['Backend', 'Event-driven systems', 'Web'],
   },
   {
     title: 'Neural Network from Scratch',
-    description:
-      'Implemented a multi-layer perceptron, backpropagation, SGD, and momentum in NumPy.',
-    stack: ['Python', 'NumPy', 'Machine learning'],
-    visualLabel: 'MACHINE LEARNING',
+    context:
+      'A modular multilayer perceptron built entirely in NumPy, with a test client for MNIST predictions.',
+    role:
+      'Implemented backpropagation, SGD, momentum, and learning-rate decay without a high-level ML framework.',
+    tags: ['Python', 'NumPy', 'Machine learning'],
+    links: [
+      {
+        label: 'Source on GitHub',
+        href: 'https://github.com/Obakeng-Mogale/neural-network-from-scratch',
+      },
+    ],
   },
   {
     title: 'WISTL Language Compiler',
-    description:
-      'Created an LL(1) compiler for the JVM with parsing, type checking, and bytecode generation.',
-    stack: ['C', 'Compiler design', 'JVM'],
-    visualLabel: 'LANGUAGES & COMPILERS',
+    context: 'An LL(1) compiler for WISTL that targets the Java Virtual Machine.',
+    role:
+      'Built lexical analysis, recursive-descent parsing, type checking, and bytecode generation; passed all integration tests.',
+    tags: ['C', 'Compiler design', 'JVM'],
   },
   {
     title: 'LaunchLab Hackathons',
-    description:
-      'Prototyped health-tech and cloud tools into full-stack hackathon MVPs.',
-    stack: ['Full-stack', 'Rapid prototyping', '2024–2025'],
-    visualLabel: 'RAPID PROTOTYPING',
+    context:
+      'Two 48-hour events focused on health-tech and cloud scalability.',
+    role: 'Prototyped and deployed functional full-stack MVPs with the teams.',
+    tags: ['Health-tech', 'Cloud scalability', '2024—2025'],
+    links: [
+      {
+        label: 'Hackathon repository',
+        href: 'https://github.com/Obakeng-Mogale/hackathon',
+      },
+    ],
   },
 ]
 
@@ -94,32 +116,27 @@ export const skillGroups = [
     skills: ['C', 'C++', 'Java', 'Python', 'x86 Assembly (NASM)', 'JavaScript', 'SQL'],
   },
   {
-    category: 'Frameworks & libraries',
+    category: 'Libraries & frameworks',
     skills: ['NumPy', 'TensorFlow / Keras', 'scikit-learn', 'Flask', 'OpenMP', 'MPI'],
   },
   {
-    category: 'Tools & systems',
-    skills: ['Linux', 'Git & GitHub', 'GDB', 'Valgrind', 'NoSQL', 'Neovim'],
-  },
-  {
-    category: 'Focus areas',
-    skills: ['Systems programming', 'Compiler design', 'Concurrency', 'Computer architecture', 'Machine learning'],
+    category: 'Tools',
+    skills: ['Linux', 'Git / GitHub', 'GDB', 'Valgrind', 'NoSQL', 'Neovim'],
   },
 ]
 
 export const education: Education[] = [
   {
     institution: 'Stellenbosch University',
-    qualification: 'BSc Computer Science · Focal area: Data Science',
-    dates: 'Jan 2024 – Dec 2026 (Expected)',
-    location: 'Stellenbosch, South Africa',
-    details: 'Focus: data science, algorithms, systems, and machine learning.',
+    qualification: 'BSc Computer Science · Data Science',
+    dates: '2024—2026 (expected)',
+    details:
+      'Coursework includes algorithms, systems programming, computer architecture, statistics, and machine learning.',
   },
   {
     institution: 'The Way Christian School',
-    qualification: 'National Senior Certificate (NSC)',
-    dates: 'Jan 2019 – Dec 2023',
-    location: 'Pretoria, South Africa',
+    qualification: 'National Senior Certificate',
+    dates: '2019—2023',
     details: 'Cum Laude Leadership Program.',
   },
 ]
